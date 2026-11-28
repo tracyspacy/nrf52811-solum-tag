@@ -11,6 +11,10 @@ I'm not going to cover a whole process of how I came to the solution, just simpl
 If you are interested in more complex uses including wireles communications via zigbee, please check this https://github.com/OpenEPaperLink/OpenEPaperLink
 
 
+### Check the board revision
+
+SOLUM also shipped an EL029H4WRC with a Silicon Labs EFR32BG22. Check the main chip or PCB marking before selecting a flash target. The board marked `SILABS 2.9 R23-01` uses the BG22. The instructions below target the nRF52811 variant. For the BG22 firmware, see [OpenDisplay for Silicon Labs](https://github.com/OpenDisplay/Firmware_Silabs).
+
 ### STEP 1 - setup the pico-probe
 It is a quite straigth forward step: 
 - go to https://github.com/raspberrypi/debugprobe/releases/tag/debugprobe-v2.2.1 
